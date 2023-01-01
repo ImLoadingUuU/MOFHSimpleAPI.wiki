@@ -1,0 +1,2 @@
+- Register API
+- Softaculous API
