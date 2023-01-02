@@ -22,3 +22,19 @@ URL : `yourAPIurl.com/vpanel/auth`
 ## Usage
 - uname - Username
 - passwd - Password
+## What it Returns?
+### Success Returns
+```json
+{
+        "message": "Success",
+        "authID": "ID",
+        "successful": true
+      }
+```
+### Error Returns`
+```json
+{
+        "message": "Success",
+        "successful": false
+      }
+```
