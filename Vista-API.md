@@ -1,7 +1,8 @@
-# Register API
-## Methods
+# Methods
 ALL METHODS USE `POST`
 
+# Register API
+<img src="https://github.com/ImLoadingUuU/MOFHSimpleAPI/blob/main/imgs/allowed.png?raw=true" width="400" height="50"></img>
 
 URL : `yourAPIurl.com/register`
 
