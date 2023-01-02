@@ -15,14 +15,11 @@ URL : `yourAPIurl.com/register`
 - clientEmail - Email*
 - code - Verification Code
 
-# Login API
-## Usage
-- uname
-- passwd
-# Activate API
+
+# Auth API
 <img src="https://github.com/ImLoadingUuU/MOFHSimpleAPI/blob/main/imgs/alert_unstable.png?raw=true" width="400" height="50"></img>
 
-URL : `yourAPIurl.com/vpanel/activate`
+URL : `yourAPIurl.com/vpanel/auth`
 ## Usage
 - uname - Username
 - passwd - Password
@@ -44,13 +41,13 @@ URL : `yourAPIurl.com/vpanel/activate`
       }
 ```
 
-# Login API
+# Activate API
 <img src="https://github.com/ImLoadingUuU/ProjectSUKA/blob/main/imgs/Info_vP_Login_Required.png?raw=true" width="710" height="160"> </img>
 
-URL: `yourAPIurl.com/vpanel/login`
+URL: `yourAPIurl.com/vpanel/activate`
 
 
 ## Usage
 
-- authID - Register Will Return,Used to Verify
-- phpsessid - Register Will Return,Used to Login
+- authID - Auth API Will Return,Used to Verify
+- phpsessid - Auth API Will Return,Used to Login
