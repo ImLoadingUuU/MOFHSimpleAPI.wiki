@@ -7,4 +7,4 @@ URL: `yourAPIurl/vpanel/execute`
 Every Request Require These Data
 type - Type of Execute Type
 ## Type Lists
-- addonDomain
+- [addonDomain](https://github.com/ImLoadingUuU/ProjectSUKA/wiki/VCA-Type-Lists#addondomain) - Add AddonDomain to Account
