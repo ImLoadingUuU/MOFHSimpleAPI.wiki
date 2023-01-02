@@ -1,1 +1,1 @@
-Welcome to the MOFHSimpleAPI wiki!
+Welcome to the ProjectSUKA wiki!
