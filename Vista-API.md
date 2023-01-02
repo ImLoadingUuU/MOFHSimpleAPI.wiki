@@ -15,6 +15,7 @@ URL : `yourAPIurl.com/register`
 - code - Verification Code
 
 # Auth API
+![](https://github.com/ImLoadingUuU/MOFHSimpleAPI/blob/main/imgs/alert_unstable.png?raw=true)
 URL : `yourAPIurl.com/vpanel/auth`
 ## Usage
 - uname - Username
