@@ -1,4 +1,7 @@
 # Register API
+## Methods
+ALL METHODS USE `POST`
+
 
 URL : `yourAPIurl.com/register`
 
@@ -10,3 +13,9 @@ URL : `yourAPIurl.com/register`
 - clientPlan - Client Plan
 - clientEmail - Email*
 - code - Verification Code
+
+# Auth API
+URL : `yourAPIurl.com/vpanel/auth`
+## Usage
+- uname - Username
+- passwd - Password
